@@ -1,0 +1,7 @@
+ID,Threat,Likelihood_1_to_5,Impact_1_to_5,Risk_Score,Risk_Level,Treatment
+T01,Account compromise,3,5,15,High,"Security Defaults, MFA, sign-in review"
+T02,Data exposure,3,5,15,High,"Private access, encryption, access reviews"
+T03,Privilege escalation,3,4,12,High,"Least privilege, RBAC and inheritance reviews"
+T04,Database compromise,2,5,10,High,"Network restrictions, encryption, monitoring"
+T05,Ransomware / data loss,3,5,15,High,"Backups, recovery testing, monitoring"
+T06,Cloud misconfiguration,4,4,16,High,Secure configuration review
